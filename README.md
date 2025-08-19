@@ -7,7 +7,7 @@
        width="600" />
 </p>
 
-**Autor:** Miguel Ángel Toro Romo  
+**Autor:** Miguel Ángel Camargo Gamba  
 **Fecha:** 8-ago-2025  
 
 ---
