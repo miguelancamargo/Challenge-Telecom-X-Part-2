@@ -286,4 +286,4 @@ Telecom_X_part_2
 ---
 ## 📫 Contacto
 
-Para consultas o colaboración: [miguel.toro.romo@gmail.com](mailto:miguel.toro.romo@gmail.com)
+Para consultas o colaboración: [miguel.angel.camargo56@gmail.com](mailto:miguel.angel.camargo56@gmail.com)
